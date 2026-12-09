@@ -16,6 +16,9 @@
         "PASSWORD_RESET_CODE_INVALID": "The provided password reset token is invalid, please request a new email.",
         "EMAIL_VERIFICATION_REQUIRED": "Please verify your email address before using this feature."
       }
+    },
+    "password": {
+      "requirements": "Passwords must at least be 8 characters, with one uppercase, one lowercase, one number, and one special character"
     }
   },
   "platform": {
