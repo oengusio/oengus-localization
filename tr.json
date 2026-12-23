@@ -505,15 +505,13 @@
             "webhook": {
                 "error": {
                     "max": "Webhook bağlantısı çok uzun",
-                    "marathonParameter": "Gerekli maraton parametresini kaçırıyorsunuz",
                     "offline": "Webhook'a ulaşılamadı. Bunun doğru URL olduğundan emin misiniz?"
                 },
                 "announceAcceptedSubmissions": {
                     "title": "Kabul edilen koşucuları duyurun"
                 },
                 "label": "Webhook",
-                "help": "Yeni bir gönderim/bağış yapıldığında etkinlikleri almak için bir web kancası ekleyebilirsiniz. Daha fazla ayrıntı için lütfen bir yöneticiyle iletişime geçin.",
-                "botNotice": "Bu bir Oengus bot web kancasıdır; yani oengus bot, belirttiğiniz kanallara yerleştirmeler gönderecektir"
+                "help": "Yeni bir gönderim/bağış yapıldığında etkinlikleri almak için bir web kancası ekleyebilirsiniz. Daha fazla ayrıntı için lütfen bir yöneticiyle iletişime geçin."
             },
             "maxCategoriesPerGame": {
                 "error": {

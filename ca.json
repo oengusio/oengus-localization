@@ -398,13 +398,11 @@
                 "label": "Suport de donacions"
             },
             "webhook": {
-                "botNotice": "Això és un webhook del bot d'Oengus. Això vol dir que el bot d'Oengus enviarà miniatures als canals que especifiquis",
                 "label": "Webhook",
                 "help": "Pots afegir-hi un webhook per rebre avisos quan es fa una nova proposta/donació. Si us plau, contacta amb un administrador per a més detalls.",
                 "error": {
                     "offline": "No puc arribar al webhook. Segur que l'enllaç és correcte?",
-                    "max": "L'enllaç de webhook és massa llarg",
-                    "marathonParameter": "Falta el paràmetre exigit de marató"
+                    "max": "L'enllaç de webhook és massa llarg"
                 },
                 "announceAcceptedSubmissions": {
                     "title": "Publica intents acceptats"

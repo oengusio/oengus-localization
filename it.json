@@ -307,13 +307,11 @@
                 "label": "Webhook",
                 "error": {
                     "max": "Link al webhook troppo lungo",
-                    "marathonParameter": "Non hai inserito il parametro obbligatorio della maratona",
                     "offline": "Impossibile raggiungere il webhook. Controllare che l'URL sia corretto."
                 },
                 "announceAcceptedSubmissions": {
                     "title": "Annuncia run accettate"
                 },
-                "botNotice": "Questo è un webhook di Oengus bot, il che significa che Oengus bot invierà embed nel canale specificato",
                 "help": "È possibile aggiungere un webhook per attivare eventi per ogni nuova proposta o donazione. Si prega di contattare un amministratore per maggiori informazioni."
             },
             "discordPrivacy": {

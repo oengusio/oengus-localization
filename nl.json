@@ -770,10 +770,8 @@
                 "help": "Je kan een webhook toevoegen om events te krijgen als er is gedoneerd/run gesubmit. Contacteer een administrator voor meer details.",
                 "error": {
                     "offline": "Kan de webhook niet bereiken. Weet je zeker dat dit de goede URL is?",
-                    "max": "Webhook link is te lang",
-                    "marathonParameter": "Je mist de benodigde marathon parameter"
+                    "max": "Webhook link is te lang"
                 },
-                "botNotice": "Dit is een Oengus bot webhook, dit betekent dat de oengus bot je ingesloten berichten stuurt naar jouw gekozen kanaal",
                 "announceAcceptedSubmissions": {
                     "title": "Geaccepteerde runs aankondigen"
                 }

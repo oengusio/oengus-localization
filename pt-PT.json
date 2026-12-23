@@ -277,14 +277,12 @@
             },
             "webhook": {
                 "error": {
-                    "marathonParameter": "Está a faltar o parâmetro de maratona necessário",
                     "max": "A ligação do webhook é demasiado longa",
                     "offline": "Não foi possível aceder ao webhook. Tem a certeza de que este é o URL correto?"
                 },
                 "announceAcceptedSubmissions": {
                     "title": "Anunciar as corridas aceites"
                 },
-                "botNotice": "Este é um webhook do bot Oengus, o que significa que o bot Oengus enviará embeds para os canais que especificar",
                 "label": "Webhook",
                 "help": "Pode adicionar um webhook para obter eventos quando é efectuada uma nova submissão/doação. Contacte um administrador para obter mais informações."
             },

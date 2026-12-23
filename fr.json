@@ -785,10 +785,8 @@
                 "help": "Vous pouvez ajouter un webhook pour obtenir des évènements lors d'une nouvelle soumission / un nouveau don. Veuillez contacter un administrateur pour plus de détails.",
                 "error": {
                     "offline": "Impossible d'accéder au webhook. Êtes-vous sûr·e que c'est la bonne URL ?",
-                    "max": "Le lien Webhook est trop long",
-                    "marathonParameter": "Il vous manque le paramètre marathon requis"
+                    "max": "Le lien Webhook est trop long"
                 },
-                "botNotice": "Ceci est un webhook de bot Oengus, ce qui signifie que le bot oengus enverra des incorporations aux canaux que vous spécifiez",
                 "announceAcceptedSubmissions": {
                     "title": "Annoncer les runs acceptés"
                 }

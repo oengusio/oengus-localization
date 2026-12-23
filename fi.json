@@ -457,9 +457,7 @@
             },
             "webhook": {
                 "help": "Voit lisätä webhook-linkin saadaksesi tiedon uudesta pelistä tai lahjoituksesta. Ota yhteys ylläpitoon lisätietoja varten.",
-                "botNotice": "Tämä on Oengus-botti webhook-linkki. Tämä",
                 "error": {
-                    "marathonParameter": "Vaadittu tapahtuman tieto puuttuu",
                     "max": "Webhook-linkki on liian pitkä",
                     "offline": "Webhook-linkkiä ei löydy, oletko varma, että tämä on oikea osoite?"
                 },

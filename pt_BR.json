@@ -527,13 +527,11 @@
             },
             "webhook": {
                 "label": "Webhook",
-                "botNotice": "Este é um Webhook do bot Oengus, o que significa que o bot oengus enviará incorporações para os canais que você especificar",
                 "announceAcceptedSubmissions": {
                     "title": "Anuncie corridas aceitas"
                 },
                 "error": {
                     "max": "O link do Webhook é muito longo",
-                    "marathonParameter": "Está faltando o parâmetro maratona (obrigatório)",
                     "offline": "Não foi possível acessar o Webhook. Tem certeza de que este é o URL correto?"
                 },
                 "help": "Você pode adicionar um Webhook para obter eventos quando uma nova inscrição/doação for feito. Entre em contato com um administrador para obter mais detalhes."
