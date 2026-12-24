@@ -1079,7 +1079,11 @@
                 "body": [
                     "Está prestes a apagar a sua conta Oengus.",
                     "ESTA AÇÃO NÃO PODE SER ANULADA!",
-                    "Introduza o seu nome de utilizador nesta caixa para confirmar que pretende eliminar a sua conta."
+                    "Acontecerão as seguintes coisas:",
+                    "Os seus lugares em horários serão transferidos para um utilizador fantasma",
+                    "As suas submissões para maratonas serão transferidas para um utilizador fantasma",
+                    "As suas maratonas serão eliminadas",
+                    "Por favor introduza o seu nome de utilizador nesta caixa para confirmar que deseja eliminar a sua conta."
                 ],
                 "settingsDeleteBtn": "Eliminar a conta",
                 "btnDelete": "Eliminar a conta :(",
@@ -1129,7 +1133,8 @@
             "savedGames": {
                 "label": "Visibilidade de jogos guardados",
                 "yesOption": "Mostrar os meus jogos guardados publicamente"
-            }
+            },
+            "userId": "O seu id de utilizador: {{userId}}"
         },
         "savedGames": {
             "patronNudge": "Se está a suportar o Oengus no patreon poderá adicionar ou modificar as suas speedruns guardadas aqui",
@@ -1387,7 +1392,9 @@
         "GY": "Guiana",
         "BG": "Bulgária",
         "BF": "Burquina Faso",
-        "BI": "Burundi"
+        "BI": "Burundi",
+        "GB-SCT": "Escócia",
+        "GB-WLS": "País de Gales"
     },
     "login": {
         "title": "Aceder à sua conta Oengus",
@@ -1405,7 +1412,8 @@
             "title": "Iniciar sessão com um fornecedor",
             "twitch": "Iniciar sessão com o Twitch",
             "discord": "Iniciar sessão com o Discord",
-            "google": "Iniciar sessão com o Google"
+            "google": "Iniciar sessão com o Google",
+            "subtitle": "Iniciar sessão com um fornecedor só é possível após ligá-la a uma conta Oengus existente. Não pode criar uma conta através destes botões."
         }
     },
     "patrons": {
@@ -1508,7 +1516,10 @@
             "title": "Repor a sua palavra-passe!",
             "tokenMissing": "O seu token de redefinição de palavra-passe está em falta, clique novamente na ligação do seu e-mail."
         },
-        "emailVerificationRequired": "Verifique o seu endereço de correio eletrónico antes de utilizar esta funcionalidade."
+        "emailVerificationRequired": "Verifique o seu endereço de correio eletrónico antes de utilizar esta funcionalidade.",
+        "password": {
+            "requirements": "Palavras passe devem ter pelo menos 8 carateres, com uma letra maiúscula, uma letra minúscula, um número, e um caractere especial"
+        }
     },
     "calendar": {
         "allDay": "Todo o dia",
@@ -1571,7 +1582,12 @@
             "par3": "Para ter acesso a todas as funcionalidades, inicie sessão com a seguinte ligação. Poderá criar novas maratonas e participar em maratonas existentes:",
             "par4": {
                 "sandbox": "<b>Está no ambiente sandbox, disponível para fins de teste e descoberta. Se pretender criar uma maratona real, vá para o <a href=\"https://oengus.io\">site principal</a>.</b>",
-                "prod": "Se pretende testar a aplicação antes de criar a maratona, por favor vá a<a href=\"https://sandbox.oengus.io\">ambiente sandbox</a>. Está disponível para todos os seus fins de teste e descoberta."
+                "prod": "Se pretende testar a aplicação antes de criar a maratona, por favor vá a<a href=\"https://sandbox.oengus.io\">ambiente sandbox</a>. Está disponível para todos os seus fins de teste e descoberta.",
+                "prod_new": "Se deseja testar a aplicação antes de criar uma maratona, por favor vá para o [ambiente sandbox ](https://sandbox.oengus.io). Está disponível para todos os seus testes e fins de investigação.",
+                "sandbox_new": {
+                    "line1": "**Está no ambiente sandbox, disponível para fins de teste e descoberta. Se deseja realmente criar uma maratona, por favor vá para o [website principal](https://oengus.io).**",
+                    "line2": "Este ambiente é reiniciado a cada Domingo para cumprir com o RGPD. Isto significa que precisa de criar uma nova conta para testar quando isto acontece."
+                }
             }
         },
         "welcomeTitle": "Bem-vindo a Oengus!",
